@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+bin/
+.project
+.settings
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
